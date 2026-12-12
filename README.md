@@ -1,16 +1,14 @@
-## Hi there 👋
+## 👋 About Me
 
-<!--
-**hatem-abdelrahman/hatem-abdelrahman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineering graduate passionate about Backend Development and building reliable, scalable applications.
 
-Here are some ideas to get you started:
+I primarily work with Java, Spring Boot, Node.js, TypeScript, and relational databases.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### GitHub History
+
+I previously used another GitHub account during my university years, where I maintained academic projects, assignments, and early development work.
+
+Due to losing access to that account, I've moved my development activity to this profile.
+
+- **Current GitHub:** You're here!
+- **Previous GitHub:** [Hatem-Ashraf](https://github.com/Hatem-Ashraf) — Academic projects and earlier development work.
